@@ -1,0 +1,6 @@
+{
+  "serverName": "FF-2018-OLD Local Prototype",
+  "apiBaseUrl": "http://127.0.0.1:3000",
+  "mode": "independent-prototype",
+  "note": "Configuration for this standalone prototype only; not an official Free Fire LocalConfig."
+}
